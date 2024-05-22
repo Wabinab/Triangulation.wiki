@@ -1,0 +1,1 @@
+The program could be downloaded from here: https://github.com/Wabinab/Triangulation/releases/tag/v1.0
